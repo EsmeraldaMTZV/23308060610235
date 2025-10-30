@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+<h2>Clasificador de Alimentos</h2>
+<form method="POST">
+
+<div class="mb-3">
+  <label for="GRASAS" class="form-label">Grasas</label>
+  <input type="numero_G" class="form-control" id="grasas" placeholder="grasas">
+
+  <select class="form-select" multiple aria-label="Multiple select example">
+  <option selected>Grasas(g)</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+
+<div class="mb-3">
+  <label for="PROTEINAS" class="form-label">PROTEINAS</label>
+  <input type="numero_P" class="form-control" id="proteinas" placeholder="proteinas">
+  <select class="form-select" multiple aria-label="Multiple select example">
+  <option selected>Proteinas(g)</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+</div>
+
+<div class="mb-3">
+  <label for="CARBOHIDRATOS" class="form-label">CARBOHIDRATOS</label>
+  <input type="numero_C" class="form-control" id="carbohidratos" placeholder="carbohidratos">
+   <select class="form-select" multiple aria-label="Multiple select example">
+  <option selected>Carbohidratos(g)</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+  <option value="6">6</option>
+
+</select>
+</div>
+
+<footer>
+    <button type="button" class="btn btn-primary">Añadir y clasifica</button>
+</footer>
+
+{% endblock %}
